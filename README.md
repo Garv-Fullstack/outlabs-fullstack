@@ -627,3 +627,6 @@ The `main` branch contains the current project baseline.
 This project is currently intended as a personal/educational full-stack engineering project.
 
 License terms can be added here when the project is prepared for public distribution.
+
+
+App presentation - https://drive.google.com/file/d/1_w_W-8_zbNUL5mY_mZmWoHz957MJ-DTO/view?usp=drivesdk
